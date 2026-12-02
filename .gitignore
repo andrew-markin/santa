@@ -1,0 +1,37 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files, keys and certificates
+.env
+.env.*
+!.env.example
+.certs
+*.pem
+*.key
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Local documents and agent settings
+SPECS.md
+.claude/launch.json
+.claude/settings.local.json

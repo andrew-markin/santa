@@ -1,0 +1,46 @@
+{
+  "name": "santa",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "icons": "node scripts/icons.mjs",
+    "scenario": "NODE_EXTRA_CA_CERTS=.certs/localhost.pem node scripts/scenario.mjs",
+    "demo-data": "NODE_EXTRA_CA_CERTS=.certs/localhost.pem node scripts/demo-data.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "npm run typecheck:app && npm run typecheck:server && npm run typecheck:shared",
+    "typecheck:app": "npx -y -p vue-tsc@3 -p typescript@5 vue-tsc --noEmit -p .nuxt/tsconfig.app.json",
+    "typecheck:server": "npx -y -p vue-tsc@3 -p typescript@5 vue-tsc --noEmit -p .nuxt/tsconfig.server.json",
+    "typecheck:shared": "npx -y -p vue-tsc@3 -p typescript@5 vue-tsc --noEmit -p .nuxt/tsconfig.shared.json"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.143",
+    "@internationalized/date": "^3.12.4",
+    "@nuxt/ui": "^4.13.1",
+    "@nuxtjs/i18n": "^10.7.0",
+    "better-sqlite3-multiple-ciphers": "^13.2.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.43",
+    "vue-router": "^5.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.12.0",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
+    "prettier": "^3.9.10",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^6.0.3",
+    "vitest": "^5.0.4"
+  },
+  "allowScripts": {
+    "better-sqlite3-multiple-ciphers": false
+  }
+}
