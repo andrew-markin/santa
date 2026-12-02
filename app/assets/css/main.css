@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+@layer base {
+  /* Keep the layout from shifting when pages with and without a scrollbar alternate */
+  html {
+    scrollbar-gutter: stable;
+  }
+}
+
+/*
+ * Thin scrollbars without arrow buttons.
+ * Chromium ignores ::-webkit-scrollbar once scrollbar-width/scrollbar-color are set,
+ * so the standard property is applied only where the pseudo-elements are unsupported (Firefox).
+ */
+@layer base {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 9999px;
+    background: var(--ui-border-accented) padding-box;
+  }
+
+  /* Firefox: keep the default width, "thin" turns its overlay scrollbars into hairlines */
+  @supports not selector(::-webkit-scrollbar) {
+    * {
+      scrollbar-color: var(--ui-border-accented) transparent;
+    }
+  }
+}

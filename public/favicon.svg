@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- The same gift box as scripts/icons.mjs draws for the PNG icons -->
+  <rect width="100" height="100" fill="#166534"/>
+  <circle cx="39" cy="28" r="9" fill="#dc2626"/>
+  <circle cx="61" cy="28" r="9" fill="#dc2626"/>
+  <rect x="44.5" y="24" width="11" height="18" rx="2" fill="#dc2626"/>
+  <rect x="23" y="39" width="54" height="39" rx="5" fill="#fff6ed"/>
+  <rect x="44" y="39" width="12" height="39" fill="#dc2626"/>
+</svg>
